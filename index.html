@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FAISI IKKA GAMES</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080b18;
+    color: white;
+}
+
+header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #11152b;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    color: #00e5ff;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 5px 8px;
+    font-size: 14px;
+    display: inline-block;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(135deg, #15113c, #092d45);
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #00e5ff;
+}
+
+.hero p {
+    color: #c5c8df;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #00c8ff;
+    color: #080b18;
+    padding: 12px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+  box-shadow: 0 0 12px rgba(0, 200, 255, 0.35);
+}
+
+.games {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.games h2 {
+    margin-bottom: 25px;
+    color: #a78bfa;
+}
+
+.game-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: #171c35;
+    padding: 25px;
+    border: 1px solid #343b61;
+    border-radius: 12px;
+    width: 280px;
+}
+
+.card h3 {
+    color: #00e5ff;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #b9bfd6;
+    margin-bottom: 18px;
+}
+
+.about {
+    text-align: center;
+    padding: 45px 20px;
+    background: #11152b;
+}
+
+.about p {
+    color: #c5c8df;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    color: #9299b5;
+}
+  .status {
+    color: #001f3f;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    }
+  .card {
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #00e5ff;
+    }
+  .hero {
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">FAISI IKKA GAMES</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>WELCOME TO <span>MY GAMING WORLD</span></h1>
+    <p>Discover games. Explore adventures.</p>
+    <a href="#games" class="btn">Explore Games</a>
+</section>
+
+<section class="games" id="games">
+    <h2>MY GAMES</h2>
+
+    <div class="game-container">
+
+        <div class="card">
+            <h3>Fun Carroms</h3>
+            <p>My first game project.</p>
+          <p class="status">COMING SOON</p>
+            <a href="carrom.html" class="btn">View Game</a>
+        </div>
+
+        <div class="card">
+    <h3>Mountain Racing</h3>
+    <p>Drive through mountain roads.</p>
+          <p class="status">COMING SOON</p>
+    <a href="racing.html" class="btn">View Game</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>ABOUT US</h2>
+    <p>FAISI IKKA GAMES is an independent game development studio.</p>
+    <h3>Developer: FAISI IKKA</h3>
+</section>
+
+<footer>
+    © 2026 FAISI IKKA GAMES
+</footer>
+
+</body>
+</html>
